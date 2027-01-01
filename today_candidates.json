@@ -1,6 +1,6 @@
 ﻿{
-  "generated_at": "2026-12-31 13:05:44",
-  "date": "2026-12-31",
+  "generated_at": "2027-01-01 13:14:33",
+  "date": "2027-01-01",
   "purpose": "quick_open_checker.py input",
   "rules": "거래대금TOP60 + 전략후보 병합. 전략후보는 추격금지/보유자대응/후행수박/가짜수박주의/이격115↑/RSI70↑ 기본 제외 + V9.7 와이코프 전용검색 후보 병합",
   "quick_candidates": [
